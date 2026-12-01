@@ -1282,7 +1282,7 @@ CREATE TABLE public.location_attrs (
     domain character varying(64) DEFAULT NULL::character varying,
     aname character varying(64) DEFAULT ''::character varying NOT NULL,
     atype integer DEFAULT 0 NOT NULL,
-    avalue character varying(512) DEFAULT ''::character varying NOT NULL,
+    avalue character varying(2048) DEFAULT ''::character varying NOT NULL,
     last_modified timestamp without time zone DEFAULT '2000-01-01 00:00:01'::timestamp without time zone NOT NULL
 );
 
